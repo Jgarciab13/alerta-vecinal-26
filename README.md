@@ -10,6 +10,6 @@ Recibe en vivo las alertas de los celulares con la app, hace sonar la sirena has
 
 Autor: Jorge Eduardo García Bayona, Miembro del Directorio de GRUPO ACG.
 
-Licencia de uso otorgada a la Municipalidad Distrital de Veintiséis de Octubre del 19 de noviembre de 2026 al 31 de diciembre de 2030. Prohibida la copia, modificación o distribución de este software sin autorización escrita de GRUPO ACG.
+Licencia de uso otorgada a la Municipalidad Distrital de Veintiséis de Octubre del 19 de noviembre de 2026 al 31 de diciembre de 2030. La web no se bloquea automáticamente al vencer ese plazo. Prohibida la copia, modificación o distribución de este software sin autorización escrita de GRUPO ACG.
 
 Mapa: © colaboradores de OpenStreetMap.
